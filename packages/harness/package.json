@@ -1,0 +1,91 @@
+{
+  "name": "dsh-pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek",
+  "version": "0.1.0",
+  "description": "PDF, Word, Excel and PPT viewer: preview Office documents (docx, xlsx, pptx), PDF, WPS, Pages, Numbers, Keynote and OpenDocument files in the sidebar, with Excel charts shown. Converts Pages and WPS files to Office formats. Runs locally.",
+  "homepage": "https://zhiyuanv.com/docpeek.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "Office文档预览",
+    "PDF预览",
+    "文档预览",
+    "Word预览",
+    "Excel预览",
+    "PPT预览",
+    "WPS文档预览",
+    "Excel图表",
+    "Pages转Word",
+    "WPS转Office",
+    "Keynote转PPT",
+    "Numbers转Excel",
+    "打开pages文件",
+    "PDF阅读器",
+    "pdf viewer",
+    "office viewer",
+    "document viewer",
+    "pdf",
+    "viewer",
+    "word",
+    "excel",
+    "ppt",
+    "powerpoint",
+    "office",
+    "docx",
+    "xlsx",
+    "pptx",
+    "wps",
+    "pages",
+    "numbers",
+    "keynote",
+    "odt",
+    "csv",
+    "preview",
+    "deepseek",
+    "docpeek"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "vcruntime",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
