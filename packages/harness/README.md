@@ -2,6 +2,8 @@
 
 Click a file in the DeepSeek Harness right sidebar and read it there. No office suite to install, no other window pops up.
 
+To see the built-in sample first, click “+” in the right sidebar and pick the **DocPeek** card.
+
 ## What it opens
 
 | Kind | Extensions |
