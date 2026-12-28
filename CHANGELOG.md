@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 (2026-12-28)
+
+- Improve the Windows fallback for special file names. Ignore extra engine logs and reject incomplete conversions after a crash.
+
 ## 0.1.3 (2026-12-28)
 
 - Improve Windows conversion for long and network paths. Recheck uncertain runtime results and distinguish a recovered conversion from a failed preview.
