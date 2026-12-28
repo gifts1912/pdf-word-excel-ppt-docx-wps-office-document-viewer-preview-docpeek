@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (2026-12-28)
+
+- Improve Windows conversion for long and network paths. Recheck uncertain runtime results and distinguish a recovered conversion from a failed preview.
+
 ## 0.1.2 (2026-12-26)
 
 - Billing & Account UI: Remove legacy 7-day refund copy and in-plugin refund button across web panels, paywall banners, and skill guides.
