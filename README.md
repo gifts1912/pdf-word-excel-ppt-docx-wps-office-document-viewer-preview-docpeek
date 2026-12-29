@@ -12,7 +12,7 @@ dsh plugin --profile web add dsh-pdf-word-excel-ppt-docx-wps-office-document-vie
 
 Desktop app: replace `web` with `desktop`, or search for `DocPeek` in the plugin market.
 
-## What it does
+## Features
 
 Click a file in the DeepSeek Harness right sidebar and read it there. No office suite to install, no other window pops up.
 
@@ -32,6 +32,14 @@ Click a file in the DeepSeek Harness right sidebar and read it there. No office 
 - Everything is free; no sign-in.
 - To go back to the built-in preview, pick it under "Open with" in the file header.
 - After the first install, "Try the example" in the bottom-right corner shows built-in samples without any file of your own.
+
+## Example
+
+Click any `.docx`, `.xlsx`, `.pptx`, `.pdf`, `.wps`, or `.pages` file in the DeepSeek Harness file tree to preview it in the right sidebar, or click **Try the example** in the welcome hint. To install on the DeepSeek Harness desktop profile:
+
+```bash
+dsh plugin --profile desktop add dsh-pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek
+```
 
 ## How it works
 
