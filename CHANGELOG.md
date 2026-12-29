@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 (2026-12-29)
+
+- Open Pages documents on Linux under non-UTF-8 locales and recover wrapped Pages archives during preview and Office export.
+
 ## 0.1.5 (2026-12-29)
 
 - Handle RTF files saved as .doc, existing output paths, and additional conversion diagnostics on Windows.
