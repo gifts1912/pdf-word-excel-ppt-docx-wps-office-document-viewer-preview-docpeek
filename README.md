@@ -29,7 +29,7 @@ Click a file in the DeepSeek Harness right sidebar and read it there. No office 
 - **Excel charts, pictures and conditional formatting are shown**, sheet by sheet.
 - Text documents and slides are shown page by page, with selectable text, zoom and page navigation.
 - Apple and WPS files can be **saved as Word, Excel or PowerPoint** in one click: the new file is placed next to the original, which is left untouched; existing files are never overwritten.
-- Everything is free; no sign-in.
+- Try 5 files for free, then pay ¥19.9 once for lifetime access. Built-in examples do not count.
 - To go back to the built-in preview, pick it under "Open with" in the file header.
 - After the first install, "Try the example" in the bottom-right corner shows built-in samples without any file of your own.
 
@@ -90,7 +90,7 @@ Office文档预览与PDF预览：Word预览、Excel预览、PPT预览、WPS文�
 - **Excel 的图表、图片、条件格式照常显示**，按工作表切换。
 - 文字和演示文稿按页显示，文字可以选中复制，可以缩放、翻页。
 - 苹果和 WPS 文件可以**一键另存成 Word、Excel、PowerPoint**：新文件放在原文件旁边，原文件不动，不覆盖已有文件。
-- 全部功能免费，不用登录。
+- 免费试用 5 次，之后一次支付 ¥19.9 开通终身会员，不自动续费。内置示例不计次。
 - 想换回自带预览：在文件头部的“打开方式”里选。
 - 首次安装后右下角有“体验示例”，不需要任何文件就能看到效果。
 

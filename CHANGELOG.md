@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7 (2026-12-29)
+
+- Try DocPeek with 5 files for free. Unlock lifetime access for ¥19.9 with a one-time payment. Built-in demos do not count.
+- DocPeek 可免费试用 5 次，内置示例不计次。一次支付 ¥19.9 开通终身会员，无需续费。
+
 ## 0.1.6 (2026-12-29)
 
 - Open Pages documents on Linux under non-UTF-8 locales and recover wrapped Pages archives during preview and Office export.

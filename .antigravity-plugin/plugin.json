@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "docpeek",
   "displayName": "PDF, Word, Excel & PPT Viewer · DocPeek",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "PDF, Word, Excel and PPT viewer: preview Office documents (docx, xlsx, pptx), PDF, WPS, Pages, Numbers, Keynote and OpenDocument files in the sidebar, with Excel charts shown. Converts Pages and WPS files to Office formats. Runs locally.",
   "suggestedPrompts": [
     "Use DocPeek in the current workspace",

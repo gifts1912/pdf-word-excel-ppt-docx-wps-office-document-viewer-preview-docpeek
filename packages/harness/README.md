@@ -17,7 +17,7 @@ To see the built-in sample first, click “+” in the right sidebar and pick th
 - **Excel charts, pictures and conditional formatting are shown**, sheet by sheet.
 - Text documents and slides are shown page by page, with selectable text, zoom and page navigation.
 - Apple and WPS files can be **saved as Word, Excel or PowerPoint** in one click: the new file is placed next to the original, which is left untouched; existing files are never overwritten.
-- Everything is free; no sign-in.
+- Try 5 files for free, then pay ¥19.9 once for lifetime access. Built-in examples do not count.
 - To go back to the built-in preview, pick it under "Open with" in the file header.
 - After the first install, "Try the example" in the bottom-right corner shows built-in samples without any file of your own.
 
