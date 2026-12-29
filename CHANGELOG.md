@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 (2026-12-29)
+
+- Handle RTF files saved as .doc, existing output paths, and additional conversion diagnostics on Windows.
+
 ## 0.1.4 (2026-12-28)
 
 - Improve the Windows fallback for special file names. Ignore extra engine logs and reject incomplete conversions after a crash.
