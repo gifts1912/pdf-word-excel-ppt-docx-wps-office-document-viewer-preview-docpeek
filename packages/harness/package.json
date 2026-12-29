@@ -1,6 +1,6 @@
 {
   "name": "dsh-pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "PDF, Word, Excel and PPT viewer: preview Office documents (docx, xlsx, pptx), PDF, WPS, Pages, Numbers, Keynote and OpenDocument files in the sidebar, with Excel charts shown. Converts Pages and WPS files to Office formats. Runs locally.",
   "homepage": "https://zhiyuanv.com/docpeek.html",
   "repository": {

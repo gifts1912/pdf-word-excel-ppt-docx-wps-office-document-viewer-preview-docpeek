@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.8 (2026-12-29)
+
+- Improve Windows runtime installation and recovery after interruption. Check engine responses and handle nested Pages documents and Chinese paths on Linux.
+- 改进 Windows 运行库安装和中断恢复，校验引擎响应，处理嵌套 Pages 文档和 Linux 中文路径。
+
 ## 0.1.7 (2026-12-29)
 
 - Try DocPeek with 5 files for free. Unlock lifetime access for ¥19.9 with a one-time payment. Built-in demos do not count.
