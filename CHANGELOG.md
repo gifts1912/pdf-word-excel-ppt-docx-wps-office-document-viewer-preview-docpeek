@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10 - 2026-12-30
+
+- Keep the existing document conversion fallback and improve account recovery after checkout.
+
 ## 0.1.8 (2026-12-29)
 
 - Improve Windows runtime installation and recovery after interruption. Check engine responses and handle nested Pages documents and Chinese paths on Linux.
